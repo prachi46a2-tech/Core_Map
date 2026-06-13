@@ -139,6 +139,7 @@ def serve_frontend():
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="google-site-verification" content="hdsMq-4JX29heijwXMC_DRaOX0Crcax2jupGYmSWCZc" />
         <title>CORE_MAP Multi-File Staging Workspace</title>
         <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
         <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
