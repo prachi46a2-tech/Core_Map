@@ -2,7 +2,6 @@
 
 ### *Google Maps for Software Architecture & Debugging Intelligence.*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 **The core problem:** Humans cannot mentally model large, legacy software systems efficiently. While modern AI assistants excel at writing isolated code snippets, they lack the macroscopic context needed to help developers navigate, trace, and debug complex, highly-coupled architectures.
 
