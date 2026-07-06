@@ -2,6 +2,7 @@
 
 ### *Google Maps for Software Architecture & Debugging Intelligence.*
 
+🚀 **[Live API Endpoint](https://core-map.onrender.com/)** | 📑 **[Interactive Swagger Docs](https://core-map.onrender.com/docs)**
 
 **The core problem:** Humans cannot mentally model large, legacy software systems efficiently. While modern AI assistants excel at writing isolated code snippets, they lack the macroscopic context needed to help developers navigate, trace, and debug complex, highly-coupled architectures.
 
@@ -59,4 +60,5 @@ Core_Map leverages deterministic static analysis combined with LLM semantic reas
 ### Setup
 1. Clone the repository and navigate into it:
    ```bash
+   git clone [https://github.com/prachi46a2-tech/Core_Map.git](https://github.com/prachi46a2-tech/Core_Map.git)
    cd Core_Map
